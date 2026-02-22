@@ -5,3 +5,9 @@ __pycache__/
 .DS_Store
 *.log
 brain/
+conversations/
+implicit/
+scratch/
+knowledge/
+mcp_config.json
+installation_id
